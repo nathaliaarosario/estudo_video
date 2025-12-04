@@ -1,0 +1,69 @@
+Aula 1 
+
+Desenvolvimneto Front-end (WEB  App ou site hospedado)
+
+Material de Apoio
+https://github.com/professorjosedeassis/html5css3
+
+Passo 1: Preparação do ambiente de desenvolvimento
+- Instalar o VSCode: https://code.visualstudio.com/download
+- Instalar a extensão live server (Servidor WEB Local)
+- Instalar Google Chrome (para desenvolver,por causa das ferramentas do desenvolvedor)
+
+Passo 2: Sempre criar uma estrutura de pastas para organizar o projeto 
+Exemplos: 
+pasta icon (para armazenar ícones)
+pasta img (para srmazenar imagens)
+
+Passo 3: Criar o wireframe (templade) do projeto antes de iniciar a programação
+- Dica:
+Figma (ferramenta de layout) 
+Briefing (planejamento - pesquisa)
+
+______________________________________________________________________________________
+HTML (hyper text markup language)
+- linguagem de marcação de texto
+<tang></tang> -> interpretada pelo navegador de internet (transformar em sites/link....)
+<!----> tag de comentário (não é processada pelo navegador)
+obrigatório uma página inicial chmada index.html
+_______________________________________________________________________________________
+
+Super Dica: 
+! (No VSCode gera um templade do html5css3)
+combinações de teclas <alt><shift><f>
+"Alinhamento automático so código (indentação)"
+- se o código fdicar vermelho existe um erro de sintaxe (digitação)
+________________________________________________________________________________________
+
+
+SEO (Técnica para organizar o site (rank na primeira página))
+"Palavras chaves"
+
+1º título so site
+2º Descrição do site (máximo 150 caracteres)
+3º Níveis de subtítulo - heading tags (H1, H2, H3, H4, H5 e H6)
+ - <h1> 1 Por página (subtítulo)
+ - <h2> Hierarquia
+    <h3> 
+4º Parágrafo <p> - nunca deixar um testo sem parágrafo
+5º Tags semântica usadas na  organização do conteúdo 
+    <hearder>Cabeçalho</hearder> -- (Google procura aqui)
+    <nav>Menu</nav>
+    <main>Conteúdo principal (1 main por pagina)</main>-- (Google procura aqui)
+    <section>organização do Conteúdo</section>
+    <footer>Rodapé</footer>
+    
+____________________________________________________________________________________________
+Tags não semântica (usadas no layout)
+<div><</div> (Container)
+<span></span> (Exceção a regra de um layout(como se vc tem uma frase e vc quer só uma palvra de cor diferente, vc usa o span))
+
+____________________________________________________________________________________________
+Identificadores
+id (#) - usado uma unica vez
+class (.) - reuso
+
+_____________________________________________________________________________________________
+Navegação na estrutura de pastas
+./ (avançar um nível)
+../ (retrtoceder um nível)

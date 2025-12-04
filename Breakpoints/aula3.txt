@@ -1,0 +1,24 @@
+Dicas:
+1) Sempre identar(alinhar o código)
+<ALT><Shift><F>
+
+2) Validar o código HTML
+https://validator.w3.org/
+
+3) Validar o código css
+https://jigsaw.w3.org/css-validator/
+OBS : Ele não consegue validar variáveis
+
+______________________________________________________
+Breakpoints -> Pontos de quebra em layouts responsivos
+Medias Queries (CSS)
+
+Iniciar sempre pelo smatphone no modo portrait
+(neste caso não aplicar sobre Media Querie)
+
+Explicação didática sobre Media Querie 
+
+É como se fosse uma estrutura do tipo "se" if()
+if (condição) {
+    //condição verdadeira
+}
